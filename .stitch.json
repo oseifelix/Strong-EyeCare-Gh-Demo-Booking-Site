@@ -1,0 +1,30 @@
+{
+  "project": {
+    "id": "15895641699895324241",
+    "name": "projects/15895641699895324241",
+    "title": "Strong Eye Care Booking",
+    "projectType": "DESIGN_V2",
+    "updatedAt": "2026-12-14T10:09:47.097882Z"
+  },
+  "designSystem": {
+    "displayName": "Strong Eye Care - Design System",
+    "resourceName": "assets/canvas_node_node_15102863235807532806"
+  },
+  "screens": [
+    {
+      "name": "projects/15895641699895324241/screens/node_1898108022409030850",
+      "title": "Strong Eye Care — Booking Website",
+      "device": "MOBILE",
+      "size": "390x6768",
+      "localFile": "public/index.html"
+    },
+    {
+      "name": "projects/15895641699895324241/screens/node_9807116464342520631",
+      "title": "Strong Eye Care — Owner Dashboard (/admin)",
+      "device": "DESKTOP",
+      "size": "1280x1024",
+      "localFile": "public/admin.html"
+    }
+  ],
+  "syncedAt": "2026-12-14T10:22:57.743Z"
+}

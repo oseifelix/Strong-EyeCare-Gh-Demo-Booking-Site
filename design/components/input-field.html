@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Field — Strong Eye Care Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crisp-white': '#FFFFFF',
+        'ice-blue': '#F4F8FB',
+        'deep-navy': '#0F2942',
+        'medical-blue': '#1A73E8',
+        'trust-teal': '#0D9488',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'success-container': '#B3FFF3',
+        'on-success-container': '#00201D',
+        'warning': '#9E4300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCB',
+        'on-warning-container': '#341100',
+        'light-primary': '#005BC0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8E2FF',
+        'light-on-primary-container': '#001A41',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B3FFF3',
+        'light-on-secondary-container': '#00201D',
+        'light-surface': '#FFFFFF',
+        'light-surface-subtle': '#F4F8FB',
+        'light-surface-container-low': '#F4F8FB',
+        'light-surface-container': '#E9F1FF',
+        'light-surface-container-high': '#D1E4FF',
+        'light-on-surface': '#0F2942',
+        'light-on-surface-variant': '#314863',
+        'light-outline': '#617996',
+        'light-outline-variant': '#D1E4FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-subtle text-light-on-surface font-body antialiased min-h-screen">
+  <main class="max-w-5xl mx-auto px-6 py-10 flex flex-col gap-10">
+    <header class="flex flex-col gap-2">
+      <span class="font-label text-label-sm text-trust-teal uppercase tracking-widest">Forms</span>
+      <h1 class="font-headline text-headline-lg text-deep-navy">Input Field</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant">Sticker sheet exported from the “Strong Eye Care - Design System” Stitch design system.</p>
+    </header>
+    <section class="flex flex-col gap-4">
+      <h2 class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">Text</h2>
+      <div class="p-6 bg-light-surface rounded-lg border border-light-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Full Name <span class="text-light-error">*</span></span>
+        <input
+          type="text"
+          placeholder="Kwame Mensah"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface px-3.5 py-2.5 text-body-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Enter patient's full legal name</span>
+      </label>
+    </div>
+      </div>
+    </section>
+    <section class="flex flex-col gap-4">
+      <h2 class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">With Icon</h2>
+      <div class="p-6 bg-light-surface rounded-lg border border-light-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Phone / Contact Number <span class="text-light-error">*</span></span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">call</span>
+          <input
+            type="tel"
+            placeholder="024 XXX XXXX"
+            inputmode="tel"
+            class="w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface pl-10 pr-3.5 py-2.5 font-mono text-mono-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none"
+          >
+        </div>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">We will call or message to confirm your slot</span>
+      </label>
+    </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

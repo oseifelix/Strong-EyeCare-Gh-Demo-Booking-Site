@@ -1,0 +1,18 @@
+{
+  "name": "strong-eye-care-gh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Strong Eye Care booking website and owner dashboard — Firebase Hosting, Firestore, Authentication and Google Apps Script.",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "start": "node scripts/serve.js",
+    "emulators": "firebase emulators:start --only auth,firestore,hosting",
+    "seed": "node scripts/seed-emulator.js",
+    "verify": "node scripts/verify-site.js",
+    "deploy": "firebase deploy --only hosting,firestore:rules,firestore:indexes"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.39.0",
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "tokens": {
+    "colors": [
+      {
+        "id": "error",
+        "value": "#BA1A1A",
+        "foreground": "#FFFFFF",
+        "name": "Error",
+        "role": "error"
+      },
+      {
+        "value": "#FFDAD6",
+        "id": "error-container",
+        "name": "Error Container",
+        "role": "error-container",
+        "foreground": "#410002"
+      },
+      {
+        "role": "outline",
+        "id": "outline",
+        "name": "Outline",
+        "value": "#617996"
+      },
+      {
+        "role": "outline-variant",
+        "name": "Outline Variant",
+        "value": "#D1E4FF",
+        "id": "outline-variant"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "name": "Primary",
+        "value": "#005BC0",
+        "role": "primary",
+        "id": "primary"
+      },
+      {
+        "name": "Primary Container",
+        "role": "primary-container",
+        "foreground": "#001A41",
+        "id": "primary-container",
+        "value": "#D8E2FF"
+      },
+      {
+        "value": "#006A61",
+        "id": "secondary",
+        "name": "Secondary",
+        "role": "secondary",
+        "foreground": "#FFFFFF"
+      },
+      {
+        "foreground": "#00201D",
+        "id": "secondary-container",
+        "name": "Secondary Container",
+        "value": "#B3FFF3",
+        "role": "secondary-container"
+      },
+      {
+        "id": "surface",
+        "name": "Surface",
+        "role": "surface",
+        "foreground": "#0F2942",
+        "value": "#FFFFFF"
+      },
+      {
+        "value": "#E9F1FF",
+        "role": "surface-container",
+        "id": "surface-container",
+        "name": "Surface Container"
+      },
+      {
+        "role": "surface-container-high",
+        "name": "Surface Container High",
+        "value": "#D1E4FF",
+        "id": "surface-container-high"
+      },
+      {
+        "role": "surface-container-low",
+        "name": "Surface Container Low",
+        "id": "surface-container-low",
+        "value": "#F4F8FB"
+      },
+      {
+        "role": "surface-subtle",
+        "name": "Surface Subtle",
+        "value": "#F4F8FB",
+        "id": "surface-subtle"
+      },
+      {
+        "id": "crisp-white",
+        "value": "#FFFFFF",
+        "role": "crisp-white",
+        "name": "Crisp White"
+      },
+      {
+        "role": "deep-navy",
+        "value": "#0F2942",
+        "name": "Deep Navy",
+        "id": "deep-navy"
+      },
+      {
+        "role": "ice-blue",
+        "value": "#F4F8FB",
+        "name": "Ice Blue",
+        "id": "ice-blue"
+      },
+      {
+        "value": "#1A73E8",
+        "role": "medical-blue",
+        "id": "medical-blue",
+        "name": "Medical Blue"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "name": "Success",
+        "role": "success",
+        "value": "#006A61",
+        "id": "success"
+      },
+      {
+        "id": "success-container",
+        "name": "Success Container",
+        "role": "success-container",
+        "foreground": "#00201D",
+        "value": "#B3FFF3"
+      },
+      {
+        "role": "trust-teal",
+        "name": "Trust Teal",
+        "value": "#0D9488",
+        "id": "trust-teal"
+      },
+      {
+        "id": "warning",
+        "name": "Warning",
+        "role": "warning",
+        "value": "#9E4300",
+        "foreground": "#FFFFFF"
+      },
+      {
+        "id": "warning-container",
+        "foreground": "#341100",
+        "value": "#FFDBCB",
+        "name": "Warning Container",
+        "role": "warning-container"
+      }
+    ],
+    "spacing": [
+      {
+        "id": "gutter-lg",
+        "name": "gutter-lg",
+        "value": "24px"
+      },
+      {
+        "id": "gutter-md",
+        "name": "gutter-md",
+        "value": "16px"
+      },
+      {
+        "id": "gutter-sm",
+        "value": "8px",
+        "name": "gutter-sm"
+      },
+      {
+        "id": "gutter-xl",
+        "name": "gutter-xl",
+        "value": "32px"
+      },
+      {
+        "value": "4px",
+        "id": "gutter-xs",
+        "name": "gutter-xs"
+      },
+      {
+        "value": "16px",
+        "id": "page-margin",
+        "name": "page-margin"
+      },
+      {
+        "value": "64px",
+        "id": "section",
+        "name": "section"
+      }
+    ],
+    "type": [
+      {
+        "letterSpacing": "0px",
+        "weight": 400,
+        "name": "Body LG",
+        "size": "16px",
+        "lineHeight": "24px",
+        "id": "body-lg",
+        "family": "PT Sans"
+      },
+      {
+        "letterSpacing": "0px",
+        "family": "PT Sans",
+        "weight": 400,
+        "lineHeight": "22px",
+        "id": "body-md",
+        "name": "Body MD",
+        "size": "15px"
+      },
+      {
+        "weight": 400,
+        "letterSpacing": "0.1px",
+        "family": "PT Sans",
+        "lineHeight": "18px",
+        "name": "Body SM",
+        "size": "13px",
+        "id": "body-sm"
+      },
+      {
+        "id": "display-lg",
+        "letterSpacing": "-0.5px",
+        "lineHeight": "52px",
+        "family": "PT Serif",
+        "weight": 700,
+        "name": "Display LG",
+        "size": "44px"
+      },
+      {
+        "weight": 700,
+        "id": "headline-lg",
+        "family": "PT Serif",
+        "letterSpacing": "-0.25px",
+        "lineHeight": "42px",
+        "name": "Headline LG",
+        "size": "34px"
+      },
+      {
+        "lineHeight": "32px",
+        "id": "headline-md",
+        "family": "PT Serif",
+        "letterSpacing": "0px",
+        "weight": 700,
+        "name": "Headline MD",
+        "size": "24px"
+      },
+      {
+        "id": "label-lg",
+        "weight": 700,
+        "name": "Label LG",
+        "size": "15px",
+        "family": "PT Sans",
+        "lineHeight": "20px",
+        "letterSpacing": "0.1px"
+      },
+      {
+        "family": "PT Sans",
+        "lineHeight": "18px",
+        "name": "Label MD",
+        "size": "13px",
+        "letterSpacing": "0.2px",
+        "weight": 700,
+        "id": "label-md"
+      },
+      {
+        "lineHeight": "16px",
+        "family": "PT Sans",
+        "weight": 700,
+        "id": "label-sm",
+        "letterSpacing": "0.25px",
+        "name": "Label SM",
+        "size": "12px"
+      },
+      {
+        "family": "PT Mono",
+        "letterSpacing": "0px",
+        "name": "Mono MD",
+        "size": "14px",
+        "id": "mono-md",
+        "weight": 400,
+        "lineHeight": "20px"
+      },
+      {
+        "lineHeight": "16px",
+        "letterSpacing": "0px",
+        "weight": 400,
+        "id": "mono-sm",
+        "name": "Mono SM",
+        "size": "12px",
+        "family": "PT Mono"
+      },
+      {
+        "lineHeight": "28px",
+        "id": "title-lg",
+        "name": "Title LG",
+        "size": "20px",
+        "family": "PT Sans",
+        "letterSpacing": "0px",
+        "weight": 700
+      },
+      {
+        "weight": 700,
+        "id": "title-md",
+        "family": "PT Sans",
+        "letterSpacing": "0px",
+        "lineHeight": "26px",
+        "name": "Title MD",
+        "size": "18px"
+      }
+    ],
+    "radius": [
+      {
+        "value": "10px",
+        "name": "DEFAULT",
+        "id": "DEFAULT"
+      },
+      {
+        "value": "9999px",
+        "id": "full",
+        "name": "full"
+      },
+      {
+        "name": "lg",
+        "id": "lg",
+        "value": "16px"
+      },
+      {
+        "value": "12px",
+        "id": "md",
+        "name": "md"
+      },
+      {
+        "value": "6px",
+        "name": "sm",
+        "id": "sm"
+      },
+      {
+        "value": "24px",
+        "id": "xl",
+        "name": "xl"
+      }
+    ],
+    "surface": {
+      "light": {
+        "surface": "#E9F1FF",
+        "foreground": "#0F2942",
+        "onSurface": "#314863",
+        "outline": "#D1E4FF",
+        "background": "#FFFFFF"
+      }
+    }
+  },
+  "isGeneratingComponents": false,
+  "designMd": "---\nname: \"Strong Eye Care — Clinical Optical Design System\"\ndescription: \"A clean, trustworthy healthcare and optical design system built for Strong Eye Care in Kumasi, Ghana, balancing clinical authority with warm patient accessibility.\"\n---\n\n## Overview\n\nStrong Eye Care's design system pairs crisp clinical clarity with approachable, mobile-first usability for patients in Kumasi, Ghana, and efficient operational control for clinic staff. The aesthetic is **Corporate / Modern Healthcare**: generous whitespace, soft ice-blue tonal layers, deep navy typographic anchors, and high-contrast medical blue and teal actions. Every touch target, form control, and status indicator is designed for immediate legibility on mobile screens and desktop workstations alike.\n\n## Colors\n\nThe palette preserves Strong Eye Care's exact brand colors—crisp white (`#FFFFFF`), soft ice-blue (`#F4F8FB`), deep navy (`#0F2942`), vibrant medical blue (`#1A73E8`), and subtle teal (`#0D9488`)—while pairing interactive text-bearing surfaces with WCAG AA contrast-compliant roles.\n\n- **Brand Accents:** `medical-blue` (`#1A73E8`) and `trust-teal` (`#0D9488`) anchor brand identity, icons, and decorative trust highlights.\n- **Interactive Primary & Secondary:** `light.primary` (`#005BC0`) and `light.secondary` (`#006A61`) guarantee >= 4.5:1 contrast with white text on buttons and active pills.\n- **Surfaces & Ink:** Crisp white (`#FFFFFF`) cards rest on soft ice-blue (`#F4F8FB`) sections, with deep navy (`#0F2942`) primary text and slate-navy (`#314863`) secondary copy.\n\n```yaml\ncolors:\n  crisp-white: \"#FFFFFF\"\n  ice-blue: \"#F4F8FB\"\n  deep-navy: \"#0F2942\"\n  medical-blue: \"#1A73E8\"\n  trust-teal: \"#0D9488\"\n  success: \"#006A61\"\n  on-success: \"#FFFFFF\"\n  success-container: \"#B3FFF3\"\n  on-success-container: \"#00201D\"\n  warning: \"#9E4300\"\n  on-warning: \"#FFFFFF\"\n  warning-container: \"#FFDBCB\"\n  on-warning-container: \"#341100\"\n  light:\n    primary: \"#005BC0\"\n    on-primary: \"#FFFFFF\"\n    primary-container: \"#D8E2FF\"\n    on-primary-container: \"#001A41\"\n    secondary: \"#006A61\"\n    on-secondary: \"#FFFFFF\"\n    secondary-container: \"#B3FFF3\"\n    on-secondary-container: \"#00201D\"\n    surface: \"#FFFFFF\"\n    surface-subtle: \"#F4F8FB\"\n    surface-container-low: \"#F4F8FB\"\n    surface-container: \"#E9F1FF\"\n    surface-container-high: \"#D1E4FF\"\n    on-surface: \"#0F2942\"\n    on-surface-variant: \"#314863\"\n    outline: \"#617996\"\n    outline-variant: \"#D1E4FF\"\n    error: \"#BA1A1A\"\n    on-error: \"#FFFFFF\"\n    error-container: \"#FFDAD6\"\n    on-error-container: \"#410002\"\n```\n\n## Typography\n\nStrong Eye Care uses a high-legibility contrast pairing: **PT Serif** for display and section headlines to convey clinical authority and warmth, **PT Sans** for all body copy, form labels, and navigation to ensure effortless scanning on mobile devices, and **PT Mono** for appointment timestamps, KPI metrics, and contact numbers.\n\n```yaml\ntypography:\n  display-lg:\n    fontFamily: \"PT Serif\"\n    fontSize: 44px\n    fontWeight: 700\n    lineHeight: 52px\n    letterSpacing: -0.5px\n  display-lg-mobile:\n    fontFamily: \"PT Serif\"\n    fontSize: 30px\n    fontWeight: 700\n    lineHeight: 38px\n    letterSpacing: -0.25px\n  headline-lg:\n    fontFamily: \"PT Serif\"\n    fontSize: 34px\n    fontWeight: 700\n    lineHeight: 42px\n    letterSpacing: -0.25px\n  headline-lg-mobile:\n    fontFamily: \"PT Serif\"\n    fontSize: 26px\n    fontWeight: 700\n    lineHeight: 34px\n    letterSpacing: -0.15px\n  headline-md:\n    fontFamily: \"PT Serif\"\n    fontSize: 24px\n    fontWeight: 700\n    lineHeight: 32px\n    letterSpacing: 0px\n  title-lg:\n    fontFamily: \"PT Sans\"\n    fontSize: 20px\n    fontWeight: 700\n    lineHeight: 28px\n    letterSpacing: 0px\n  title-md:\n    fontFamily: \"PT Sans\"\n    fontSize: 18px\n    fontWeight: 700\n    lineHeight: 26px\n    letterSpacing: 0px\n  body-lg:\n    fontFamily: \"PT Sans\"\n    fontSize: 16px\n    fontWeight: 400\n    lineHeight: 24px\n    letterSpacing: 0px\n  body-md:\n    fontFamily: \"PT Sans\"\n    fontSize: 15px\n    fontWeight: 400\n    lineHeight: 22px\n    letterSpacing: 0px\n  body-sm:\n    fontFamily: \"PT Sans\"\n    fontSize: 13px\n    fontWeight: 400\n    lineHeight: 18px\n    letterSpacing: 0.1px\n  label-lg:\n    fontFamily: \"PT Sans\"\n    fontSize: 15px\n    fontWeight: 700\n    lineHeight: 20px\n    letterSpacing: 0.1px\n  label-md:\n    fontFamily: \"PT Sans\"\n    fontSize: 13px\n    fontWeight: 700\n    lineHeight: 18px\n    letterSpacing: 0.2px\n  label-sm:\n    fontFamily: \"PT Sans\"\n    fontSize: 12px\n    fontWeight: 700\n    lineHeight: 16px\n    letterSpacing: 0.25px\n  mono-md:\n    fontFamily: \"PT Mono\"\n    fontSize: 14px\n    fontWeight: 400\n    lineHeight: 20px\n    letterSpacing: 0px\n  mono-sm:\n    fontFamily: \"PT Mono\"\n    fontSize: 12px\n    fontWeight: 400\n    lineHeight: 16px\n    letterSpacing: 0px\n```\n\n## Layout & Spacing\n\nThe layout uses a **Mobile-First Fluid Grid** (`390px` single-column stack with `16px` page margins and `44px+` tap targets) that expands to a **12-Column Centered Container** (`max-w-6xl`, `1152px`) on tablet and desktop viewports (`md:` / `lg:`). All spacing adheres to a `4px`/`8px` rhythm, keeping internal component padding distinct from section spacing.\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section: 64px\n  page-margin: 16px\n```\n\n## Elevation & Depth\n\nHierarchy relies on **Tonal Layering and Crisp Hairline Borders** rather than heavy drop shadows. Primary content sections alternate between `crisp-white` (`#FFFFFF`) and `ice-blue` (`#F4F8FB`), while interactive cards use `1px` `light-outline-variant` borders and subtle ambient elevation (`shadow-sm`) on hover or selection.\n\n## Shapes\n\nCards, form containers, and buttons use approachable, modern rounded corners that feel welcoming in a healthcare setting without looking playful. Nested elements step down their corner radius relative to their parent container.\n\n```yaml\nrounded:\n  sm: 6px\n  DEFAULT: 10px\n  md: 12px\n  lg: 16px\n  xl: 24px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nMotion is crisp, purposeful, and restrained. Interactive state changes (hover, service card selection, pill toggles) respond within `120ms`, while confirmation banners and modal drawers enter smoothly over `240ms`. All transitions animate only `transform`, `opacity`, and color properties, honoring `prefers-reduced-motion`.\n\n```yaml\nmotion:\n  state-change:\n    duration: 120ms\n    delay: 0ms\n    timingFunction: ease-out\n  surface-enter:\n    duration: 240ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.2, 0, 0, 1)\n  surface-exit:\n    duration: 160ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.3, 0, 1, 1)\n```\n\n## Voice & Content Strategy\n\n- **Tone of Voice:** Clear, reassuring, and respectful. Copy speaks directly to patients in Kumasi without clinical jargon (\"Request your visit in under 60 seconds—no account required\").\n- **Capitalisation:** Title Case for primary headings, service names, and CTA buttons; Sentence case for descriptions, form helper text, and clinic policies.\n- **Button & Action Labels:** Action-oriented verb phrases (`Book Your Eye Exam`, `Confirm Appointment Request`, `Export to Excel (CSV)`, `Get Directions`).\n- **Numbers & Dates:** Ghana local phone format (`024 284 5206`), 12-hour clinic hours (`8:00 AM – 6:00 PM`), and tabular numerals on all KPIs and booking timestamps.\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in\n`components/`. Each file contains the canonical, styled HTML components with\n`<!-- COMPONENT: name -->` comment markers. Read each file before use.\n\n- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`\n- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`\n- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`\n- **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`\n- **Table** → `@components/table.html` — `table-standard`, `table-interactive`, `table-selectable`\n",
+  "components": [
+    {
+      "name": "Badge",
+      "filePath": "components/badge.html",
+      "category": "Feedback",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: badge-numeric -->\n      <span\n        data-component-id=\"badge-numeric\"\n        data-component-type=\"badge\"\n        data-component-variant=\"numeric\"\n        role=\"status\"\n        class=\"inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-light-primary text-light-on-primary font-mono\"\n      >\n        <span data-design-text-token=\"label-sm\">4</span>\n      </span>\n\n      <!-- COMPONENT: badge-success -->\n      <span\n        data-component-id=\"badge-success\"\n        data-component-type=\"badge\"\n        data-component-variant=\"success\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-success\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\">Confirmed</span>\n      </span>\n\n      <!-- COMPONENT: badge-warning -->\n      <span\n        data-component-id=\"badge-warning\"\n        data-component-type=\"badge\"\n        data-component-variant=\"warning\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-warning\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\">Pending</span>\n      </span>\n\n      <!-- COMPONENT: badge-error -->\n      <span\n        data-component-id=\"badge-error\"\n        data-component-type=\"badge\"\n        data-component-variant=\"error\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-light-error\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\">Cancelled</span>\n      </span>\n    </div>",
+          "name": "Status"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: badge-dot -->\n      <span\n        data-component-id=\"badge-dot\"\n        data-component-type=\"badge\"\n        data-component-variant=\"dot\"\n        role=\"status\"\n        aria-label=\"Clinic open today\"\n        class=\"inline-block w-2.5 h-2.5 rounded-full bg-trust-teal\"\n      >\n      </span>\n    </div>",
+          "name": "Dot"
+        }
+      ],
+      "id": "badge"
+    },
+    {
+      "category": "Actions",
+      "name": "Button",
+      "filePath": "components/button.html",
+      "variants": [
+        {
+          "name": "Primary",
+          "html": "<div class=\"flex flex-wrap items-center gap-6\">\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-light-on-surface-variant\">Default</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label hover:bg-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-medical-blue focus-visible:ring-offset-2 active:scale-[0.99] transition-colors duration-state-change ease-state-change\"\n        >\n          <span data-design-text-token=\"label-lg\">Book Your Eye Exam</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-light-on-surface-variant\">Secondary</span>\n        <!-- COMPONENT: button-secondary -->\n        <button\n          data-component-id=\"button-secondary\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-md bg-light-surface text-light-primary border border-light-primary font-label hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-medical-blue focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change\"\n        >\n          <span data-design-text-token=\"label-lg\">Call 024 284 5206</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-light-on-surface-variant\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-md bg-light-surface-container text-light-on-surface-variant opacity-60 cursor-not-allowed font-label\"\n        >\n          <span data-design-text-token=\"label-lg\">Submitting...</span>\n        </button>\n      </div>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Close dialog\"\n        class=\"inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-surface-subtle text-deep-navy border border-light-outline-variant hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-medical-blue transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-[20px]\">close</span>\n      </button>\n    </div>",
+          "name": "Icon"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-md bg-light-secondary text-light-on-secondary font-label hover:bg-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-trust-teal focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-[18px]\" aria-hidden=\"true\">download</span>\n        <span data-design-text-token=\"label-lg\">Export to Excel (CSV)</span>\n      </button>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "id": "button"
+    },
+    {
+      "variants": [
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-elevated -->\n      <article\n        data-component-id=\"card-elevated\"\n        data-component-type=\"card\"\n        data-component-variant=\"elevated\"\n        class=\"bg-light-surface rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-3\"\n      >\n        <header class=\"flex items-center justify-between gap-2\">\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-deep-navy\">Comprehensive Eye Care</h3>\n          <span class=\"text-label-sm font-label text-light-secondary bg-light-secondary-container px-2.5 py-1 rounded-full\">Verified</span>\n        </header>\n        <div>\n          <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-light-on-surface-variant\">\n            Thorough vision screening, prescription accuracy, and friendly optometrist guidance at Anloga Junction.\n          </p>\n        </div>\n      </article>\n    </div>",
+          "name": "Elevated"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-action -->\n      <article\n        data-component-id=\"card-action\"\n        data-component-type=\"card\"\n        data-component-variant=\"action\"\n        class=\"bg-light-surface rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4\"\n      >\n        <header class=\"flex flex-col gap-1\">\n          <h3 data-design-text-token=\"title-lg\" class=\"font-title text-title-lg text-deep-navy\">Anloga Junction Clinic</h3>\n          <p data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Opposite Iron Birds Co Ltd, Kumasi, Ghana</p>\n        </header>\n        <div>\n          <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-light-on-surface-variant\">\n            Wheelchair-accessible entrance, parking lot, and restroom available for all patients.\n          </p>\n        </div>\n        <footer class=\"pt-2\">\n          <button type=\"button\" class=\"inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label\">\n            <span class=\"material-symbols-outlined text-[18px]\" aria-hidden=\"true\">directions</span>\n            <span data-design-text-token=\"label-lg\">Get Directions</span>\n          </button>\n        </footer>\n      </article>\n    </div>",
+          "name": "Action"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-interactive-2 -->\n      <div\n        role=\"button\"\n        tabindex=\"0\"\n        data-component-id=\"card-interactive-2\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface rounded-lg border border-light-outline-variant p-5 flex flex-col gap-3 cursor-pointer hover:border-medical-blue hover:bg-light-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-medical-blue transition-colors duration-state-change ease-state-change\"\n      >\n        <header class=\"flex items-center justify-between gap-3\">\n          <div class=\"w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0\">\n            <span class=\"material-symbols-outlined text-[22px]\" aria-hidden=\"true\">visibility</span>\n          </div>\n          <span class=\"material-symbols-outlined text-[20px] text-light-on-surface-variant\" aria-hidden=\"true\">add_circle_outline</span>\n        </header>\n        <div class=\"flex flex-col gap-1\">\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-deep-navy\">Comprehensive Eye Examination</h3>\n          <p data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Full visual acuity, eye pressure, and retinal health check.</p>\n        </div>\n      </div>\n\n      <div\n        role=\"button\"\n        tabindex=\"0\"\n        aria-pressed=\"true\"\n        data-component-id=\"card-interactive-selected\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface-container rounded-lg border-2 border-medical-blue p-5 flex flex-col gap-3 cursor-pointer shadow-sm transition-colors duration-state-change ease-state-change\"\n      >\n        <header class=\"flex items-center justify-between gap-3\">\n          <div class=\"w-11 h-11 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0\">\n            <span class=\"material-symbols-outlined text-[22px]\" aria-hidden=\"true\">directions_car</span>\n          </div>\n          <span class=\"material-symbols-outlined text-[22px] text-light-primary\" style=\"font-variation-settings: 'FILL' 1;\" aria-hidden=\"true\">check_circle</span>\n        </header>\n        <div class=\"flex flex-col gap-1\">\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-deep-navy\">DVLA Eye Test</h3>\n          <p data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Selected — added to your appointment request.</p>\n        </div>\n      </div>\n    </div>",
+          "name": "Interactive"
+        }
+      ],
+      "id": "card",
+      "name": "Card",
+      "filePath": "components/card.html",
+      "category": "Containment"
+    },
+    {
+      "variants": [
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl\">\n      <!-- COMPONENT: input-field-text -->\n      <label data-component-id=\"input-field-text\" data-component-type=\"input-field\" data-component-variant=\"text\" class=\"flex flex-col gap-1.5\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-deep-navy\">Full Name <span class=\"text-light-error\">*</span></span>\n        <input\n          type=\"text\"\n          placeholder=\"Kwame Mensah\"\n          aria-describedby=\"input-field-text-1-hint\"\n          class=\"w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface px-3.5 py-2.5 text-body-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none\"\n        >\n        <span id=\"input-field-text-1-hint\" data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">Enter patient's full legal name</span>\n      </label>\n    </div>",
+          "name": "Text"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl\">\n      <!-- COMPONENT: input-field-icon -->\n      <label data-component-id=\"input-field-icon\" data-component-type=\"input-field\" data-component-variant=\"with-icon\" class=\"flex flex-col gap-1.5\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-deep-navy\">Phone / Contact Number <span class=\"text-light-error\">*</span></span>\n        <div class=\"relative flex items-center\">\n          <span aria-hidden=\"true\" class=\"material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none\">call</span>\n          <input\n            type=\"tel\"\n            placeholder=\"024 XXX XXXX\"\n            inputmode=\"tel\"\n            class=\"w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface pl-10 pr-3.5 py-2.5 font-mono text-mono-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none\"\n          >\n        </div>\n        <span data-design-text-token=\"body-sm\" class=\"font-body text-body-sm text-light-on-surface-variant\">We will call or message to confirm your slot</span>\n      </label>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "id": "input-field",
+      "name": "Input Field",
+      "category": "Forms",
+      "filePath": "components/input-field.html"
+    },
+    {
+      "name": "Table",
+      "variants": [
+        {
+          "html": "<div class=\"w-full overflow-x-auto bg-light-surface rounded-lg border border-light-outline-variant shadow-sm\">\n      <!-- COMPONENT: table-standard -->\n      <div\n        data-component-id=\"table-standard\"\n        data-component-type=\"table\"\n        data-component-variant=\"standard\"\n      >\n        <table class=\"w-full text-left border-collapse\">\n          <thead class=\"bg-light-surface-subtle border-b border-light-outline-variant\">\n            <tr>\n              <th scope=\"col\" class=\"px-4 py-3 font-label text-deep-navy\">\n                <span data-design-text-token=\"label-md\">Day</span>\n              </th>\n              <th scope=\"col\" class=\"px-4 py-3 font-label text-deep-navy\">\n                <span data-design-text-token=\"label-md\">Clinic Hours</span>\n              </th>\n            </tr>\n          </thead>\n          <tbody class=\"divide-y divide-light-outline-variant\">\n            <tr class=\"hover:bg-light-surface-subtle/60\">\n              <td class=\"px-4 py-3 font-body text-deep-navy\">\n                <span data-design-text-token=\"body-md\">Monday – Friday</span>\n              </td>\n              <td class=\"px-4 py-3 font-mono text-light-on-surface-variant tabular-nums\">\n                <span data-design-text-token=\"mono-md\">8:00 AM – 6:00 PM</span>\n              </td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n    </div>",
+          "name": "Standard"
+        }
+      ],
+      "id": "table",
+      "filePath": "components/table.html",
+      "category": "Navigation"
+    }
+  ],
+  "identity": {
+    "voice": "- **Tone of Voice:** Clear, reassuring, and respectful. Copy speaks directly to patients in Kumasi without clinical jargon (\"Request your visit in under 60 seconds—no account required\").\n- **Capitalisation:** Title Case for primary headings, service names, and CTA buttons; Sentence case for descriptions, form helper text, and clinic policies.\n- **Button & Action Labels:** Action-oriented verb phrases (`Book Your Eye Exam`, `Confirm Appointment Request`, `Export to Excel (CSV)`, `Get Directions`).\n- **Numbers & Dates:** Ghana local phone format (`024 284 5206`), 12-hour clinic hours (`8:00 AM – 6:00 PM`), and tabular numerals on all KPIs and booking timestamps.",
+    "name": "Strong Eye Care — Clinical Optical Design System",
+    "description": "Strong Eye Care's design system pairs crisp clinical clarity with approachable, mobile-first usability for patients in Kumasi, Ghana, and efficient operational control for clinic staff. The aesthetic is **Corporate / Modern Healthcare**: generous whitespace, soft ice-blue tonal layers, deep navy typographic anchors, and high-contrast medical blue and teal actions. Every touch target, form control, and status indicator is designed for immediate legibility on mobile screens and desktop workstations alike.",
+    "statement": "A clean, trustworthy healthcare and optical design system built for Strong Eye Care in Kumasi, Ghana, balancing clinical authority with warm patient accessibility."
+  },
+  "source": "harness",
+  "version": 1
+}

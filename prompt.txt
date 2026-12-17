@@ -1,0 +1,54 @@
+Build and wire up the complete production web app for "Strong Eye Care" using the Stitch UI design, strictly following this zero-monthly-cost technical architecture. Do NOT add Cloud Functions, Firebase App Hosting, Blaze-tier services, or any paid backend subscriptions.
+
+TECH STACK & PROJECT STRUCTURE:
+- Single static site deployed to Firebase Hosting (free Spark plan) + Cloud Firestore (Spark plan) + Firebase Authentication.
+- Two routes/pages in the single deployed app:
+  1. `/` — Public landing & booking page
+  2. `/admin` — Protected clinic owner dashboard
+
+1. PUBLIC BOOKING PAGE (`/`) LOGIC:
+- Service cards on the page must sync with the booking form: clicking any service card toggles/selects that service inside the booking form's multi-select list.
+- Booking Form Validation & Fields:
+  - `fullName` (string, required)
+  - `email` (string, required, valid email format)
+  - `phone` (string, required)
+  - `services` (array of strings, at least 1 selected from: Comprehensive Eye Examination, Refraction & Vision Testing, Treatment of Various Eye Conditions, Dispensing of Lenses & Frames, Contact Lenses, Corporate Eye Care, Diagnosis of Ocular & Systemic Conditions, Child Eye Care, DVLA Eye Test)
+  - `preferredDate` & `preferredTime` (validate against clinic hours: Mon–Fri 08:00–18:00, Sat 10:00–16:00; block Sundays and show a friendly "Closed on Sundays" message)
+  - `specificNeed` (string, optional textarea for patient notes/symptoms)
+  - `submittedAt` (capture exact submission timestamp using Firestore `serverTimestamp()` AND a formatted ISO/local timestamp string `submittedAtClient` so both sorting and CSV export are exact)
+  - `status` (default: `"pending"`)
+- On Submit:
+  1. Disable submit button and show loading state.
+  2. Save the booking document to Cloud Firestore collection `bookings`.
+  3. Trigger a `POST` request to a configurable Google Apps Script Web App URL (`APPS_SCRIPT_WEBHOOK_URL` stored in a clean `config.js` / env constant) with the booking payload (`fullName`, `email`, `phone`, `services`, `preferredDate`, `preferredTime`, `specificNeed`, `submittedAtClient`) so the client's Google Apps Script logs the booking to Google Sheets and sends confirmation emails to both the patient and clinic via `MailApp` (use `mode: 'no-cors'` or standard fetch handling so CORS doesn't block form completion; treat Firestore write as the source of truth).
+  4. Show a clear confirmation card summarizing their requested date/time, selected services, and clinic phone (`024 284 5206`).
+
+2. PROTECTED OWNER DASHBOARD (`/admin`) LOGIC:
+- Gate `/admin` with Firebase Authentication (Email/Password sign-in). Unauthenticated users only see the clean login form.
+- Once authenticated, fetch bookings from Firestore `bookings` ordered by `submittedAt` descending.
+- Implement working filter tabs:
+  - **Today** (bookings with `preferredDate` = today)
+  - **This Week** (bookings within the current Mon–Sun week)
+  - **This Month** (bookings within the current calendar month)
+  - **All**
+- Each booking row must display:
+  - Time Sent (`submittedAt`)
+  - Preferred Visit Date & Time
+  - Patient Name, Phone (clickable `tel:`), Email (clickable `mailto:`)
+  - Selected Services (badges)
+  - Specific Need / Notes
+  - Status toggle/dropdown (`pending`, `confirmed`, `completed`, `cancelled`) that updates the Firestore document in real time.
+- Implement a **One-Click "Export to Excel (CSV)"** button:
+  - Exports the currently filtered view to a properly escaped `.csv` file (with UTF-8 BOM `\uFEFF` so Excel opens it cleanly) containing columns: `Time Sent, Preferred Date, Preferred Time, Patient Name, Phone, Email, Services, Specific Need, Status`.
+
+3. FIRESTORE SECURITY RULES (`firestore.rules`):
+- Write strict `firestore.rules`:
+  - `bookings` collection: allow `create` for anyone (`allow create: if request.resource.data.keys().hasAll(['fullName', 'email', 'phone', 'services', 'preferredDate', 'preferredTime', 'status', 'submittedAt']) && request.resource.data.status == 'pending';`).
+  - Allow `read`, `update`, `delete` ONLY when `request.auth != null` (authenticated clinic admin).
+  - Deny all access to any other collections by default.
+
+4. GOOGLE APPS SCRIPT FILE (`apps-script-email-handler.gs`):
+- Include a ready-to-paste `Code.gs` file in the project root (not deployed to Firebase) for the clinic owner's Google Account that receives the `doPost(e)` JSON payload, appends a row to their active Google Sheet, sends an appointment request confirmation email to the patient (`data.email`), and sends a new-booking alert email to the clinic owner via `MailApp.sendEmail()`.
+
+5. FIREBASE CONFIG:
+- Provide `firebase.json` configured strictly for Firebase Hosting (`public` directory, clean URLs / rewrite for `/admin` if SPA) and `firestore.rules`. Ensure the entire app builds cleanly for `firebase deploy --only hosting`.

@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#005BC0">
+  <title>Strong Eye Care — Owner Dashboard (/admin)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23005BC0'/%3E%3Cpath d='M12 7.5c-3.2 0-5.8 2.2-6.9 4.5 1.1 2.3 3.7 4.5 6.9 4.5s5.8-2.2 6.9-4.5c-1.1-2.3-3.7-4.5-6.9-4.5zm0 7.2a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4z' fill='white'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cae4526853ab285d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crisp-white': '#FFFFFF',
+        'ice-blue': '#F4F8FB',
+        'deep-navy': '#0F2942',
+        'medical-blue': '#1A73E8',
+        'trust-teal': '#0D9488',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'success-container': '#B3FFF3',
+        'on-success-container': '#00201D',
+        'warning': '#9E4300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCB',
+        'on-warning-container': '#341100',
+        'light-primary': '#005BC0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8E2FF',
+        'light-on-primary-container': '#001A41',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B3FFF3',
+        'light-on-secondary-container': '#00201D',
+        'light-surface': '#FFFFFF',
+        'light-surface-subtle': '#F4F8FB',
+        'light-surface-container-low': '#F4F8FB',
+        'light-surface-container': '#E9F1FF',
+        'light-surface-container-high': '#D1E4FF',
+        'light-on-surface': '#0F2942',
+        'light-on-surface-variant': '#314863',
+        'light-outline': '#617996',
+        'light-outline-variant': '#D1E4FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;family=PT+Serif:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-subtle text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Admin Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-lg py-3.5 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-deep-navy" data-design-text-token="title-md">Strong Eye Care</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Owner Dashboard · /admin</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="/" class="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-md border border-light-outline-variant bg-light-surface text-deep-navy font-label text-label-md hover:bg-light-surface-subtle transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            <span data-design-text-token="label-md">Booking Site</span>
+          </a>
+          <button id="sign-out-btn" type="button" hidden class="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-md border border-light-outline-variant bg-light-surface-subtle text-deep-navy font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Sign Out</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Protected Login View -->
+    <section id="admin-login-view" class="flex-1 flex items-center justify-center p-6">
+      <div class="w-full max-w-md bg-light-surface rounded-xl border border-light-outline-variant p-8 shadow-sm flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-sm text-trust-teal" data-design-text-token="label-sm">PROTECTED CLINIC PORTAL</span>
+          <h1 class="font-headline text-headline-md text-deep-navy" data-design-text-token="headline-md">Owner Sign In</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Sign in to review patient appointment requests and export clinic schedules.
+          </p>
+        </div>
+
+        <div id="admin-config-notice" hidden role="status" class="rounded-md border border-light-outline-variant bg-light-surface-subtle px-4 py-3 font-body text-body-sm text-light-on-surface-variant">
+          Firebase is not configured yet. Add your web app keys to <code class="font-mono text-mono-sm">public/config.js</code> before signing in.
+        </div>
+
+        <div id="login-error" role="alert" hidden class="rounded-md bg-light-error-container text-light-on-error-container px-4 py-3 font-body text-body-sm"></div>
+
+        <form id="admin-login-form" class="flex flex-col gap-4">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Email Address</span>
+            <input id="admin-email" name="email" type="email" required autocomplete="username" inputmode="email" placeholder="owner@strongeyecare.com.gh" class="w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface px-3.5 py-2.5 text-body-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Password</span>
+            <input id="admin-password" name="password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full min-h-[44px] rounded-md border border-light-outline bg-light-surface px-3.5 py-2.5 text-body-md text-deep-navy placeholder:text-light-on-surface-variant/60 focus:border-medical-blue focus:ring-2 focus:ring-medical-blue/20 focus:outline-none">
+          </label>
+
+          <button id="login-submit-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 rounded-md bg-light-primary text-light-on-primary font-label hover:bg-deep-navy transition-colors duration-state-change ease-state-change disabled:opacity-70 disabled:cursor-wait">
+            <span id="login-submit-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+            <span id="login-submit-spinner" hidden class="material-symbols-outlined text-[20px] animate-spin" aria-hidden="true">progress_activity</span>
+            <span id="login-submit-label" data-design-text-token="label-lg">Sign In to Dashboard</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Main Protected Dashboard View -->
+    <main id="admin-dashboard-view" hidden class="flex-1 max-w-7xl w-full mx-auto px-page-margin md:px-gutter-lg py-8 flex flex-col gap-6">
+
+      <!-- Header + Export CSV -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy" data-design-text-token="headline-lg">
+            Appointment Requests
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Manage incoming patient bookings at Anloga Junction, Kumasi.
+          </p>
+        </div>
+
+        <button id="export-csv-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-md bg-light-secondary text-light-on-secondary font-label hover:bg-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-trust-teal transition-colors duration-state-change ease-state-change self-start sm:self-auto">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span data-design-text-token="label-lg">Export to Excel (CSV)</span>
+        </button>
+      </div>
+
+      <!-- Dashboard Feedback Banner -->
+      <div id="csv-toast" hidden role="status" aria-live="polite" class="rounded-lg bg-success-container text-on-success-container px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+          <span id="csv-toast-text" class="font-body text-body-sm" data-design-text-token="body-sm"></span>
+        </div>
+        <button id="csv-toast-close" type="button" class="font-label text-label-sm underline">Dismiss</button>
+      </div>
+
+      <!-- Admin access / setup notice -->
+      <div id="admin-setup-notice" hidden role="alert" class="rounded-lg border border-warning/40 bg-warning-container text-on-warning-container px-4 py-3.5 flex flex-col gap-1.5">
+        <p class="font-label text-label-md">This account is not registered as a clinic admin.</p>
+        <p class="font-body text-body-sm">
+          Add a document to the Firestore <code class="font-mono text-mono-sm">admins</code> collection whose document ID is
+          <code id="admin-uid" class="font-mono text-mono-sm"></code>, then reload this page. See <code class="font-mono text-mono-sm">SETUP.md</code> for details.
+        </p>
+      </div>
+
+      <!-- Summary KPI Cards -->
+      <section aria-label="Booking summary metrics" class="grid grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface rounded-lg border border-light-outline-variant p-5 shadow-sm flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Requests</span>
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">inbox</span>
+          </div>
+          <p id="kpi-total" class="font-headline text-headline-lg text-deep-navy tabular-nums" data-design-text-token="headline-lg">0</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface rounded-lg border border-light-outline-variant p-5 shadow-sm flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Pending</span>
+            <span class="material-symbols-outlined text-[20px] text-warning" aria-hidden="true">schedule</span>
+          </div>
+          <p id="kpi-pending" class="font-headline text-headline-lg text-deep-navy tabular-nums" data-design-text-token="headline-lg">0</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface rounded-lg border border-light-outline-variant p-5 shadow-sm flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Confirmed</span>
+            <span class="material-symbols-outlined text-[20px] text-trust-teal" aria-hidden="true">event_available</span>
+          </div>
+          <p id="kpi-confirmed" class="font-headline text-headline-lg text-deep-navy tabular-nums" data-design-text-token="headline-lg">0</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface rounded-lg border border-light-outline-variant p-5 shadow-sm flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Today&#39;s Visits</span>
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">today</span>
+          </div>
+          <p id="kpi-today" class="font-headline text-headline-lg text-deep-navy tabular-nums" data-design-text-token="headline-lg">0</p>
+        </article>
+      </section>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div role="tablist" aria-label="Filter appointments by timeframe" class="inline-flex flex-wrap items-center gap-1.5 bg-light-surface p-1.5 rounded-lg border border-light-outline-variant">
+          <button type="button" role="tab" aria-selected="false" data-filter="Today" class="filter-tab min-h-10 px-4 py-1.5 rounded-md font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-subtle transition-colors duration-state-change ease-state-change">Today</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="This Week" class="filter-tab min-h-10 px-4 py-1.5 rounded-md font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-subtle transition-colors duration-state-change ease-state-change">This Week</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="This Month" class="filter-tab min-h-10 px-4 py-1.5 rounded-md font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-subtle transition-colors duration-state-change ease-state-change">This Month</button>
+          <button type="button" role="tab" aria-selected="true" data-filter="All" class="filter-tab min-h-10 px-4 py-1.5 rounded-md font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">All</button>
+        </div>
+        <span id="visible-rows-label" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Showing 0 requests</span>
+      </div>
+
+      <!-- Responsive Bookings Table -->
+      <div class="w-full overflow-x-auto bg-light-surface rounded-lg border border-light-outline-variant shadow-sm">
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+          <table class="w-full text-left border-collapse min-w-[960px]">
+            <thead class="bg-light-surface-subtle border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Time Sent</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Patient Name</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Contact Phone</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Email</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Selected Services</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Preferred Date/Time</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Specific Need</span></th>
+                <th scope="col" class="px-4 py-3.5 font-label text-label-md text-deep-navy"><span class="text-label-md" data-design-text-token="label-md">Status</span></th>
+              </tr>
+            </thead>
+            <tbody id="bookings-tbody" class="divide-y divide-light-outline-variant">
+              <tr>
+                <td colspan="8" class="px-4 py-10 text-center font-body text-body-sm text-light-on-surface-variant">Loading appointment requests…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script type="module" src="/js/admin.js"></script>
+
+
+</body></html>
